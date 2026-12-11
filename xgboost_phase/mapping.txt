@@ -1,0 +1,5 @@
+0 monday i
+1 tuesday i
+2 wednesday i
+3 thursday i
+4 friday i
