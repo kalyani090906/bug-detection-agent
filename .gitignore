@@ -1,4 +1,16 @@
-
-*.pdf
-*.docx
+# secrets
 api key.txt
+*.env
+.claude/
+
+# reports
+*.docx
+*.pdf
+
+# environments (matched in every folder)
+.venv*/
+old_xgb*/
+
+# caches
+__pycache__/
+.pytest_cache/
